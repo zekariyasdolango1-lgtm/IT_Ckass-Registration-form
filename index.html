@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Class Registration Form</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .form-container { background: white; padding: 35px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 450px; border-top: 5px solid #007bff; }
+        h2 { text-align: center; color: #333; margin-top: 0; }
+        p { text-align: center; color: #666; font-size: 14px; }
+        label { display: block; margin-top: 15px; font-weight: 600; color: #444; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 8px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 15px; }
+        input:focus, select:focus { border-color: #007bff; outline: none; }
+        button { width: 100%; background-color: #007bff; color: white; padding: 12px; border: none; border-radius: 6px; margin-top: 25px; cursor: pointer; font-size: 17px; font-weight: bold; transition: 0.3s; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>IT Class Registration</h2>
+    <p>Please fill out the form below to register.</p>
+
+    <!-- ባገኘኸው ሊንክ የተስተካከለ ፎርም -->
+    <form action="https://formspree.io/f/mojrdgyz" method="POST">
+        
+        <!-- Student Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="Full Name" placeholder="Enter your full name" required>
+
+        <!-- Student ID -->
+        <label for="student_id">Student ID / Roll No</label>
+        <input type="text" id="student_id" name="Student ID" placeholder="Enter your ID number" required>
+
+        <!-- Gender -->
+        <label for="gender">Gender</label>
+        <select id="gender" name="Gender">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <!-- Email -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="Student Email" placeholder="example@gmail.com" required>
+
+        <!-- Department -->
+        <label for="department">Department</label>
+        <input type="text" id="department" name="Department" value="IT" readonly>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Registration</button>
+
+    </form>
+</div>
+
+</body>
+</html>
